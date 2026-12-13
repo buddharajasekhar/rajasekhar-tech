@@ -42,9 +42,10 @@ input {
 }
 
 .wrap {
-  max-width: 1120px;
-  padding: 0 26px;
-  margin: auto
+  width: 90%;
+  max-width: 1600px;
+  padding: 0 24px;
+  margin: 0 auto;
 }
 
 .header {
