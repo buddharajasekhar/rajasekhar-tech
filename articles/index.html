@@ -1,0 +1,8 @@
+---
+layout: default
+title: Articles
+permalink: /articles/
+---
+<section class="page-intro"><div class="eyebrow">KNOWLEDGE HUB</div><h1>All articles<span class="blue">.</span></h1><p>Tech, banking, software and practical how-to guides.</p></section>
+<div class="tools"><input id="search" type="search" placeholder="Search articles..." aria-label="Search articles"><div class="filters"><button type="button" class="filter active" data-filter="all">All</button>{% assign categories = site.posts | map: 'category' | uniq | sort %}{% for cat in categories %}{% if cat %}<button type="button" class="filter" data-filter="{{ cat | slugify }}">{{ cat | escape }}</button>{% endif %}{% endfor %}</div></div>
+<div class="cards articles">{% for post in site.posts %}<a class="card" data-article data-category="{{ post.category | default: 'Technology' | slugify }}" data-search="{{ post.title | append: ' ' | append: post.description | append: ' ' | append: post.category | downcase | escape }}" href="{{ post.url | relative_url }}"><span class="tag">{{ post.category | default: 'Technology' | escape }}</span><h3>{{ post.title | escape }}</h3><p>{{ post.description | default: post.excerpt | strip_html | truncate: 130 | escape }}</p><div class="card-end"><time>{{ post.date | date: '%d %b %Y' }}</time><span>Read article ↗</span></div></a>{% endfor %}</div><p id="no-results" hidden>No articles match your search.</p>

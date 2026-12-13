@@ -1,0 +1,7 @@
+---
+layout: default
+title: Home
+---
+<section class="hero"><div class="eyebrow"><span class="green-dot"></span>Technology, made simple</div><h1>Understand tech.<br><span class="shine">Make smarter choices.</span></h1><p>Helpful tech guides, banking tips and practical tutorials. Simple explanations, in Telugu and English.</p><div class="cta"><a class="button" href="{{ '/articles/' | relative_url }}">Explore articles ↗</a><a class="link" href="{{ '/about/' | relative_url }}">About this blog →</a></div></section>
+<section class="section"><div class="section-head"><div><div class="eyebrow">FROM THE BLOG</div><h2>Latest articles</h2></div><a href="{{ '/articles/' | relative_url }}">View all ↗</a></div><div class="cards">{% for post in site.posts limit:6 %}<a class="card" href="{{ post.url | relative_url }}"><span class="tag">{{ post.category | default: 'Technology' | escape }}</span><h3>{{ post.title | escape }}</h3><p>{{ post.description | default: post.excerpt | strip_html | truncate: 130 | escape }}</p><div class="card-end"><time>{{ post.date | date: '%d %b %Y' }}</time><span>Read article ↗</span></div></a>{% endfor %}</div></section>
+<section class="panel"><div><div class="eyebrow">STAY CURIOUS</div><h2>Learn something useful today.</h2><p>Bookmark this blog for straightforward tech and money guides.</p></div><a class="link" href="{{ '/articles/' | relative_url }}">Browse topics →</a></section>

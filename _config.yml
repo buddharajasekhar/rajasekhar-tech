@@ -1,0 +1,16 @@
+title: Rajasekhar Tech
+description: Tech guides, banking tips and digital-life tutorials in Telugu and English.
+url: https://buddharajasekhar.github.io
+baseurl: /rajasekhar-tech
+lang: en
+timezone: Asia/Kolkata
+permalink: /articles/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
