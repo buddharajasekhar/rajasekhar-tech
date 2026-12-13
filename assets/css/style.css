@@ -97,8 +97,8 @@ nav a:hover,
 }
 
 .hero {
-  padding: 110px 0 115px;
-  max-width: 860px
+    padding: 90px 0 100px;
+    max-width: 100%;
 }
 
 .eyebrow {
@@ -187,9 +187,9 @@ nav a:hover,
 }
 
 .cards {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
 }
 
 .card {
